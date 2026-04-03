@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quẻ Thẻ Công Ty - Hết Chán Ngay</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            height: 100vh; background: #1a1a1a; color: #fff; margin: 0; text-align: center;
+        }
+        .container {
+            border: 2px solid #d32f2f; padding: 40px; border-radius: 15px;
+            background: #262626; box-shadow: 0 0 20px rgba(211, 47, 47, 0.5);
+            width: 85%; max-width: 450px;
+        }
+        h1 { color: #ff5252; text-transform: uppercase; letter-spacing: 2px; }
+        #que-the {
+            font-size: 22px; font-weight: bold; min-height: 80px;
+            margin: 30px 0; color: #ffd740; display: flex; align-items: center; justify-content: center;
+            line-height: 1.5;
+        }
+        button {
+            padding: 15px 40px; font-size: 18px; border: none;
+            border-radius: 5px; background: #d32f2f; color: white;
+            cursor: pointer; font-weight: bold; transition: 0.3s;
+            box-shadow: 0 5px #8e1d1d;
+        }
+        button:active { transform: translateY(4px); box-shadow: 0 1px #8e1d1d; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🧧 QUẺ THẺ CÔNG TY 🧧</h1>
+        <p>Lắc nhẹ cái tay, xem nay vận gì...</p>
+        <div id="que-the">Đang chờ tổ nghề độ...</div>
+        <button onclick="lacQue()">LẮC QUẺ</button>
+    </div>
+
+    <script>
+        const listQue = [
+            "Quẻ Thượng: Sếp bà nghỉ dạy về quản fulltime kkk",
+            "Quẻ Hạ: Sếp bà sắp bước vào với gương mặt 'khó ở'. Né gấp!",
+            "Quẻ Cát: Deadline sẽ tự động biến mất như chưa từng tồn tại.",
+            "Quẻ Hung: Sếp bà chuẩn bị nói câu: 'Em xem lại thái độ của em đi...'",
+            "Quẻ Bình: Hôm nay trà sữa nổ đơn, có người bao chắc chắn.",
+            "Quẻ Đại Cát: Trúng đơn bự chà bá. Ting ting!",
+            "Quẻ Tùy Duyên: Sếp bà soi gương thấy mình đẹp nên sẽ không soi lỗi của bạn.",
+            "Quẻ Tránh Nạn: Cứ đeo tai nghe vào, ai gọi cũng giả vờ không nghe thấy.",
+            "Quẻ Linh Ứng: Laptop đứng, khỏi cần lap!",
+            "Quẻ Xuất Hành: 5h chiều nay đi nhậu."
+        ];
+
+        function lacQue() {
+            const display = document.getElementById('que-the');
+            display.innerText = "Đang lắc hũ quẻ... 🎲";
+            setTimeout(() => {
+                const random = listQue[Math.floor(Math.random() * listQue.length)];
+                display.innerText = random;
+            }, 1000);
+        }
+    </script>
+</body>
+</html>
